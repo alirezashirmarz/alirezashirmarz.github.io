@@ -1,26 +1,29 @@
 ---
 layout: about
-title: about
+title: home
 permalink: /
-subtitle: <a href='#'> Federal University of São Carlos (UFSCar)</a>. Postdoc/Visiting Researcher.
-
+subtitle: Postdoctoral Researcher · UFSCar · SMARTNESS 2030
 profile:
   align: right
   image: MyImage.jpeg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>Dep. of Computer Science</p>
-    <p>LERIS Lab</p>
-    <p>Room 4108, Building FINEP 4</p>
-    <p>Federal University of Sorocaba (UFSCar)</p>
-
-news: true # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+    <p>Department of Computer Science</p><p>LERIS Lab · Sorocaba, Brazil</p>
+news: false
+selected_papers: false
+social: true
 ---
 
-I have been a researcher and teacher in the university which my research and teaching interests have been focused on the **# Software Defined Networking (SDN)**, **# Distributed Systems**, and **# Machine Learning (ML)** for making the network more **intelligent** and **automated** for the future. 
-**Currently,** I am a **Postdoc/Visiting Researcher** at [**UFSCar**](https://www.ufscar.br) and I am working in [**LERIS** (Laboratory of Studies in Networks, Innovation, and, Software) Lab](https://leris.dcomp.ufscar.br) and I am also a part of [**SMART NEtworks and ServiceS for 2030 (SMARTNESS) Engineering Research Center (ERC)**](https://smartness2030.tech/) where I contribute as a researcher within **Cognetive Closed Control Loops Architecture for Edge IoV Services (C3LA)** and **In Edge Network Industrial Automation (NEWTON)**
+<div class="academic-hero"><span class="academic-tag">RESEARCH · TEACHING · ENGINEERING</span><h2>Intelligent networks for interactive real-time systems.</h2><p>I am a FAPESP-funded postdoctoral researcher at <a href="https://www.ufscar.br">UFSCar</a>, working with <a href="https://leris.dcomp.ufscar.br">LERIS</a> and <a href="https://smartness2030.tech/">SMARTNESS 2030</a> in collaboration with Ericsson Research. My research connects AI, programmable networks and distributed systems to improve the quality and responsiveness of interactive applications.</p><p>My academic and engineering experience spans more than ten years, from embedded systems and SDN to AI-native 5G/6G networks and real-time media.</p><div class="academic-actions"><a href="/publications/">Publications →</a><a href="/cv/">Academic experience →</a></div></div>
 
-My research interests encompass, but are not limited to, **Machine Learning (ML)** and its application in Dataplane to enhance **network automation and intelligence**. I focus particularly on **Augmented Reality (AR) and Cloud Gaming (CG)** applications, aiming to improve their **Quality of Experience (QoE)**. Additionally, I have a strong interest in Queue Management and automation strategies. I am also open to exploring new and challenging topics related to advancing network automation and intelligence. 
+## Research directions
 
+<div class="academic-grid"><article class="academic-card"><span class="academic-tag">01 · Networks</span><h3>AI-native networking</h3><p>Programmable data planes, intelligent control and network automation.</p></article><article class="academic-card"><span class="academic-tag">02 · Media</span><h3>Interactive real-time systems</h3><p>Cloud gaming, XR, adaptive streaming and QoE.</p></article><article class="academic-card"><span class="academic-tag">03 · Systems</span><h3>Distributed systems</h3><p>Edge-cloud adaptation, congestion control and reproducible experimentation.</p></article></div>
+
+## Recent research highlights
+
+- **ACM TOMM 2026:** [QoE Comparison from Real to Synthetic](https://doi.org/10.1145/3860633).
+- **IFIP Networking 2026:** [NICoLE](https://doi.org/10.23919/IFIPNetworking70592.2026.11579010).
+- **ACM Multimedia 2026:** [CGReplay++](https://github.com/dcomp-leris/CGReplaypp).
+
+[Research projects](/projects/) · [Open-source software](/repositories/) · [Teaching](/teaching/)

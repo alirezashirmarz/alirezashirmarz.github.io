@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Postdoctoral Researcher",
+    "organization": "UFSCar – LERIS Lab, Brazil",
+    "period": "Oct 2023 – present",
+    "description": "FAPESP-funded research with SMARTNESS and Ericsson Research on AI-native networks, programmable data planes, real-time media and edge systems."
+  },
+  {
+    "role": "Adjunct Professor",
+    "organization": "ADA University, Azerbaijan",
+    "period": "Sep 2023 – Feb 2024",
+    "description": "Graduate computer systems architecture and organization."
+  },
+  {
+    "role": "Adjunct Assistant Professor",
+    "organization": "Islamic Azad University, Iran",
+    "period": "Sep 2022 – Sep 2024",
+    "description": "Undergraduate and graduate operating systems and software engineering."
+  },
+  {
+    "role": "Adjunct Assistant Professor",
+    "organization": "Ale-Taha Institute of Higher Education, Iran",
+    "period": "May 2019 – May 2024",
+    "description": "Teaching computer networks, AI, data mining and distributed systems."
+  },
+  {
+    "role": "Consultant & Senior Researcher",
+    "organization": "AMITIS Insurance Co., Iran",
+    "period": "Jan 2022 – Aug 2023",
+    "description": "Distributed systems, blockchain, smart contracts and DLT."
+  },
+  {
+    "role": "Senior Researcher – ICT",
+    "organization": "Amirkabir University of Technology, Iran",
+    "period": "Jun 2011 – Sep 2021",
+    "description": "SDN and forwarding-element architecture, including switch development from TRL 1 to TRL 6."
+  },
+  {
+    "role": "Instructor",
+    "organization": "University of Applied Science & Technology, Iran",
+    "period": "Sep 2012 – Sep 2016",
+    "description": "Computer networking and operating systems."
+  },
+  {
+    "role": "Software Developer / DBA / Automation Engineer",
+    "organization": "Parsipol Company & Medical Labs, Iran",
+    "period": "May 2005 – Sep 2011",
+    "description": "Medical laboratory automation, database administration and network development."
+  }
+]

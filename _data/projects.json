@@ -1,0 +1,122 @@
+[
+  {
+    "name": "SMARTNESS 2030",
+    "category": "Academic R&D",
+    "period": "2023–present",
+    "organization": "UFSCar / LERIS / Ericsson Research",
+    "description": "Research on AI-native networks, intelligent edge systems and programmable network infrastructures within the SMARTNESS Engineering Research Center.",
+    "link": "",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "C3LA",
+    "category": "Academic R&D",
+    "period": "2023–present",
+    "organization": "SMARTNESS",
+    "description": "Cognitive closed-loop architectures for edge services, with research on intelligent network control and automation.",
+    "link": "",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "NEWTON",
+    "category": "Academic R&D",
+    "period": "2023–present",
+    "organization": "SMARTNESS",
+    "description": "In-edge networking for industrial automation, with work on intelligent network infrastructure and real-time services.",
+    "link": "",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "CGReplay & CGReplay++",
+    "category": "Research software",
+    "period": "",
+    "organization": "LERIS",
+    "description": "Platforms for synchronized cloud gaming traffic capture and replay, enabling reproducible experiments with congestion, transport protocols and quality of experience.",
+    "link": "https://github.com/dcomp-leris/CGReplaypp",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "CGSynth",
+    "category": "Research software",
+    "period": "",
+    "organization": "LERIS",
+    "description": "Synthetic cloud gaming traffic generation using AI-based timing and video synthesis, with evaluation of quality and responsiveness.",
+    "link": "https://github.com/dcomp-leris/CGSynth",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "NICoLE",
+    "category": "Academic R&D",
+    "period": "2026",
+    "organization": "LERIS",
+    "description": "In-network LLM-based agents for adaptive RTP video streaming and real-time decision making.",
+    "link": "https://doi.org/10.23919/IFIPNetworking70592.2026.11579010",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "Intelligent traffic classification",
+    "category": "Academic R&D",
+    "period": "",
+    "organization": "LERIS",
+    "description": "Machine learning and programmable data-plane mechanisms for classification of augmented reality and cloud gaming traffic.",
+    "link": "https://github.com/dcomp-leris/ARCG-DP-Deployment",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "DCTPQ",
+    "category": "Academic R&D",
+    "period": "2025",
+    "organization": "LERIS",
+    "description": "Dynamic cloud gaming traffic prioritization using machine learning and multiple queues.",
+    "link": "https://github.com/dcomp-leris/DCTPQ",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "Blockchain-based insurance systems",
+    "category": "Industrial R&D",
+    "period": "2022–2023",
+    "organization": "AMITIS Insurance Co.",
+    "description": "Consulting and research on distributed systems, distributed ledger technology, blockchain development and Solidity smart contracts.",
+    "link": "",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "Programmable network switch development",
+    "category": "Engineering R&D",
+    "period": "2011–2021",
+    "organization": "Amirkabir University of Technology",
+    "description": "End-to-end switch development including PCB design, Xilinx FPGA, OpenWrt, OpenFlow 1.3 and a 12 Gbps backplane; the platform matured from TRL 1 to TRL 6.",
+    "link": "",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "Medical laboratory automation",
+    "category": "Industrial engineering",
+    "period": "2005–2011",
+    "organization": "Parsipol Company & Medical Labs",
+    "description": "Development of medical laboratory automation software using VB.NET, database administration and network infrastructure.",
+    "link": "",
+    "video": "",
+    "github": ""
+  },
+  {
+    "name": "Embedded audio processing",
+    "category": "Engineering project",
+    "period": "2003–2009",
+    "organization": "Shahed University",
+    "description": "Bachelor’s thesis on the design and construction of an AVR-based sound effector for soprano and bass processing.",
+    "link": "",
+    "video": "",
+    "github": ""
+  }
+]
