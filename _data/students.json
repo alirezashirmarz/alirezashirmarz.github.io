@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Mateus N. Bragatto",
+    "degree": "MSc",
+    "year": 2027,
+    "title": "Implementation of a Prediction and Shared Buffer Management Algorithm in Programmable Switches",
+    "status": "Expected",
+    "link": ""
+  },
+  {
+    "name": "Hugo G. de Assis Paula",
+    "degree": "BSc",
+    "year": 2027,
+    "title": "Adaptive, network-aware video encoding for cloud gaming environments",
+    "status": "Expected",
+    "link": ""
+  },
+  {
+    "name": "Faezi S.",
+    "degree": "BSc",
+    "year": 2026,
+    "title": "Salient points identification in multimodal physiological signals for emotional state assessment",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Lorenzo G. Chiachio",
+    "degree": "BSc",
+    "year": 2025,
+    "title": "ANFIS-based model for priority queue configuration in 5G transport networks",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Carlos Henrique de França Marques",
+    "degree": "BSc",
+    "year": 2024,
+    "title": "Collection of network telemetry metrics in cloud gaming environments using programmable switches",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Cheraghi M.",
+    "degree": "MSc",
+    "year": 2024,
+    "title": "Improving QoS using intelligent slicing in 5G",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Jahangard L.",
+    "degree": "MSc",
+    "year": 2022,
+    "title": "Response time optimization via fuzzy logic in cloud computing",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Khaki M.",
+    "degree": "MSc",
+    "year": 2019,
+    "title": "A network software switch based on OpenFlow",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Mohammadi N.",
+    "degree": "MSc",
+    "year": 2022,
+    "title": "Deep learning-based encrypted applications’ discrimination in SDN",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Rezazadeh A.",
+    "degree": "MSc",
+    "year": 2022,
+    "title": "Ensemble method for network traffic discrimination in SDN",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "",
+    "degree": "MSc",
+    "year": 2022,
+    "title": "DDoS attack detection with deep learning",
+    "status": "Recorded in CV",
+    "link": ""
+  },
+  {
+    "name": "Rafiee M.",
+    "degree": "MSc",
+    "year": 2019,
+    "title": "SOM-based classification for DDoS attack detection in SDN",
+    "status": "Recorded in CV",
+    "link": ""
+  }
+]

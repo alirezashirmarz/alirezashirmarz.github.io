@@ -1,28 +1,10 @@
 ---
-layout: profiles
+layout: page
+title: supervision
 permalink: /people/
-title: people
-description: members of the lab or group
-nav: false
+nav: true
 nav_order: 7
-
-profiles:
-  # if you want to include more than one profile, just replicate the following block
-  # and create one content file for each profile inside _pages/
-  - align: right
-    image: prof_pic.jpg
-    content: about_einstein.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p>555 your office number</p>
-      <p>123 your address street</p>
-      <p>Your City, State 12345</p>
-  - align: left
-    image: prof_pic.jpg
-    content: about_einstein.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p>555 your office number</p>
-      <p>123 your address street</p>
-      <p>Your City, State 12345</p>
+description: Thesis supervision, co-advising and examination.
 ---
+
+<p>Supervision and co-advising records cover undergraduate and master's research in computer networks, intelligent systems and real-time applications.</p><h2>Expected in 2027</h2><div class="academic-grid">{% for s in site.data.students %}{% if s.status == 'Expected' %}<article class="academic-card"><span class="academic-tag">{{ s.degree }} · Expected {{ s.year }}</span><h3>{{ s.name | escape }}</h3><p>{{ s.title | escape }}</p></article>{% endif %}{% endfor %}</div><h2>Earlier supervision and advising records</h2><div class="academic-grid">{% for s in site.data.students %}{% unless s.status == 'Expected' %}<article class="academic-card"><span class="academic-tag">{{ s.degree }} · {{ s.year }}</span><h3>{% if s.name != blank %}{{ s.name | escape }}{% else %}Thesis advising record{% endif %}</h3><p>{{ s.title | escape }}</p>{% if s.link != blank %}<a href="{{ s.link }}">Thesis ↗</a>{% endif %}</article>{% endunless %}{% endfor %}</div><p>Academic examination: more than 15 MSc dissertation jury memberships.</p>

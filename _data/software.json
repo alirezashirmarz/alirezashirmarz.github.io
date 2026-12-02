@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "dcomp-leris/CGReplaypp",
+    "name": "CGReplay++",
+    "category": "Interactive media",
+    "description": "Replaying cloud gaming sessions to evaluate UDP, QUIC and SCReAM."
+  },
+  {
+    "repo": "dcomp-leris/CGReplay",
+    "name": "CGReplay",
+    "category": "Interactive media",
+    "description": "Capture and replay of synchronized cloud gaming traffic for QoE and QoS assessment."
+  },
+  {
+    "repo": "dcomp-leris/CGSynth",
+    "name": "CGSynth",
+    "category": "Interactive media",
+    "description": "Synthetic cloud gaming traffic generation and quality-of-experience modeling."
+  },
+  {
+    "repo": "dcomp-leris/ARCG-DP-Deployment",
+    "name": "AR/CG data-plane deployment",
+    "category": "Programmable networks",
+    "description": "In-network traffic classification and deployment resources."
+  },
+  {
+    "repo": "dcomp-leris/VR-AR-CG-network-telemetry",
+    "name": "Network telemetry",
+    "category": "Programmable networks",
+    "description": "Telemetry for interactive and immersive network applications."
+  },
+  {
+    "repo": "dcomp-leris/XR-AR-NTC",
+    "name": "XR/AR traffic classification",
+    "category": "Programmable networks",
+    "description": "Network traffic classification resources for extended reality."
+  },
+  {
+    "repo": "dcomp-leris/DCTPQ",
+    "name": "DCTPQ",
+    "category": "Traffic management",
+    "description": "Dynamic cloud gaming traffic prioritization and multi-queueing."
+  },
+  {
+    "repo": "dcomp-leris/POSMAC",
+    "name": "POSMAC",
+    "category": "Programmable networks",
+    "description": "In-network AR/CG traffic classification with online learning."
+  }
+]

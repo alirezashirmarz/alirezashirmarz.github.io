@@ -1,0 +1,389 @@
+[
+  {
+    "category": "Journal",
+    "year": 2026,
+    "title": "QoE Comparison from Real to Synthetic: Cloud Gaming Traffic Generation and QoE Modeling",
+    "authors": "Shirmarz A. et al.",
+    "venue": "ACM TOMM",
+    "doi": "10.1145/3860633",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2023,
+    "title": "A Comprehensive Survey on Machine Learning using SDN",
+    "authors": "Faezi S.; Shirmarz A.",
+    "venue": "Human Centric Intelligent Systems",
+    "doi": "10.1007/s44230-023-00025-3",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2023,
+    "title": "Taxonomy of Load Balancing Algorithms in Fog Computing",
+    "authors": "Ebneyousef S.; Shirmarz A.",
+    "venue": "Cluster Computing",
+    "doi": "10.1007/s10586-023-03982-3",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2022,
+    "title": "Taxonomy of Traffic Engineering in SDN",
+    "authors": "Mohammadi R.; Akleylek S.; Ghaffari A.; Shirmarz A.",
+    "venue": "Telecommunication Systems",
+    "doi": "10.1007/s11235-022-00947-6",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2022,
+    "title": "QoS Improvement with Deep Flows Discrimination in SDN",
+    "authors": "Mohammadi R.; Akleylek S.; Ghaffari A.; Shirmarz A.",
+    "venue": "Cluster Computing",
+    "doi": "10.1007/s10586-022-03729-6",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2022,
+    "title": "Network Traffic Discrimination with Deep Autoencoder in SDN",
+    "authors": "Shirmarz A.; Ghaffari A.",
+    "venue": "Journal of Ambient Intelligence and Humanized Computing",
+    "doi": "10.1007/s12652-022-03810-3",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2022,
+    "title": "Taxonomy of Green Cloud Computing Techniques",
+    "authors": "Jahangard L.; Shirmarz A.",
+    "venue": "International Journal of Energy and Environmental Engineering",
+    "doi": "10.1007/s40095-022-00497-2",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2022,
+    "title": "SOM Algorithm for DDoS Attack Detection in D-SDN",
+    "authors": "Rafie M.; Shirmarz A.",
+    "venue": "JIST",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2021,
+    "title": "Flow Routing via Non-Dominated Ranking in SDN",
+    "authors": "Shirmarz A.; Ghaffari A.",
+    "venue": "Photonic Network Communications",
+    "doi": "10.1007/s11107-021-00951-x",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2021,
+    "title": "Performance Improvement in SDN using TOPSIS",
+    "authors": "Shirmarz A.; Ghaffari A.",
+    "venue": "Journal of Grid Computing",
+    "doi": "10.1007/s10723-021-09557-z",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2021,
+    "title": "Taxonomy of Controller Placement Problem Optimization in SDN",
+    "authors": "Shirmarz A.; Ghaffari A.",
+    "venue": "Journal of Ambient Intelligence and Humanized Computing",
+    "doi": "10.1007/s12652-020-02754-w",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2020,
+    "title": "An Autonomic SDN Architecture with Performance Improvement",
+    "authors": "Shirmarz A.; Ghaffari A.",
+    "venue": "JIST",
+    "doi": "10.29252/jist.8.30.121",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2020,
+    "title": "Performance Survey in SDN-based Data Centers",
+    "authors": "Shirmarz A.; Sabaei M.; Hosseini M.",
+    "venue": "Journal of Supercomputing",
+    "doi": "10.1007/s11227-020-03180-7",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2019,
+    "title": "An Adaptive Greedy Flow Routing Algorithm for Performance Improvement in SDN",
+    "authors": "Shirmarz A.; Ghaffari A.",
+    "venue": "International Journal of Numerical Modelling",
+    "doi": "10.1002/jnm.2676",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2016,
+    "title": "Evaluation of Binary Trie-based IP Lookup Algorithms",
+    "authors": "Shirmarz A.; Sabaei M.; Hosseini M.",
+    "venue": "IJACSA",
+    "doi": "10.14569/IJACSA.2016.070620",
+    "url": ""
+  },
+  {
+    "category": "Journal",
+    "year": 2016,
+    "title": "MLP and RBF Methods in Prediction of Urban Travel",
+    "authors": "Nosrati M. et al.; Shirmarz A.",
+    "venue": "Bulletin de la Société Royale des Sciences de Liège, Vol. 85",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2026,
+    "title": "NICoLE: Are In-Network LLM-Based Agents Cost-Feasible for RTP Video Streaming?",
+    "authors": "Shirmarz A. et al.",
+    "venue": "IFIP Networking",
+    "doi": "10.23919/IFIPNetworking70592.2026.11579010",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2026,
+    "title": "When ECN Lies: Unfairness and Exploitation in L4S Architectures",
+    "authors": "Correia L.; Shirmarz A. et al.",
+    "venue": "SBRC",
+    "doi": "10.5753/sbrc.2026.19753",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2026,
+    "title": "CGReplay++: Replaying Cloud Gaming Sessions to Evaluate UDP, QUIC, and SCReAM",
+    "authors": "Shirmarz A. et al.",
+    "venue": "ACM Multimedia",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2025,
+    "title": "CGSynth: Cloud Gaming Synthesizer",
+    "authors": "Shirmarz A. et al.",
+    "venue": "ACM SIGCOMM Posters and Demos",
+    "doi": "10.1145/3744969.3748445",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2025,
+    "title": "In-Network AR/CG Traffic Classification Entirely Deployed in the Programmable Data Plane: Unlocking RTP Features and L4S Integration",
+    "authors": "Shirmarz A. et al.",
+    "venue": "IEEE NetSoft",
+    "doi": "10.1109/NetSoft64993.2025.11080610",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2025,
+    "title": "DCTPQ: Dynamic Cloud Gaming Traffic Prioritization Using Machine Learning and Multi-Queueing for QoE Enhancement",
+    "authors": "Shirmarz A. et al.",
+    "venue": "SBRC",
+    "doi": "10.5753/sbrc.2025.6266",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2025,
+    "title": "CGReplay: Capture and Replay of Cloud Gaming Traffic for QoE/QoS Assessment",
+    "authors": "Shirmarz A. et al.",
+    "venue": "IEEE NetSoft",
+    "doi": "10.1109/NetSoft64993.2025.11080563",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2024,
+    "title": "From Pixels to Packets: Traffic Classification of AR and Cloud Gaming",
+    "authors": "Shirmarz A. et al.",
+    "venue": "IEEE NetSoft",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2024,
+    "title": "MATADOR: ML-based Cloud Gaming Traffic Detection in Programmable Hardware",
+    "authors": "Kumar Singh S. et al.; Shirmarz A.",
+    "venue": "IEEE NFV-SDN",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2024,
+    "title": "POSMAC: In-Network AR/CG Traffic Classification with Online Learning",
+    "authors": "Shirmarz A. et al.",
+    "venue": "IEEE NFV-SDN",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2024,
+    "title": "Improving Efficiency in 5G using SDN and Optimal Resource Allocation",
+    "authors": "Cheraghi M.; Shirmarz A.",
+    "venue": "8th ICEECMAI, Mashhad, Iran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2024,
+    "title": "A Review of Traffic Classification in 5G",
+    "authors": "Cheraghi M.; Shirmarz A.",
+    "venue": "8th ICEECMAI, Mashhad, Iran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2022,
+    "title": "Encrypted Network Traffic Classification using DL in SDN",
+    "authors": "Mohammadi N.; Shirmarz A.",
+    "venue": "6th Global Studies Conference, Tehran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2022,
+    "title": "Encrypted Network Traffic Classification using DL in SDN",
+    "authors": "Rezazadeh A.; Shirmarz A.",
+    "venue": "6th Global Studies Conference, Tehran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2022,
+    "title": "Mammography Image Partitioning Algorithms: A Survey",
+    "authors": "Paghar M.; Shirmarz A.",
+    "venue": "3rd Conference on Medical Lab Equipment, Tehran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2023,
+    "title": "Trust Management in Fog Computing",
+    "authors": "Jalili Sh.; Shirmarz A.",
+    "venue": "7th International Conference on Electronic & Computer Engineering, Tehran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2021,
+    "title": "DDoS Attack Detection Using Ensemble Classification",
+    "authors": "Shirmarz A.; Ghaffari A.; Mohammadi R.; Akleylek S.",
+    "venue": "IEEE UBMK",
+    "doi": "10.1109/ISCTURKEY53027.2021.9654403",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2016,
+    "title": "Performance Analysis of Wavelet and Fourier Transform in OFDM",
+    "authors": "Shirmarz A.; Hoseini M.",
+    "venue": "1st International Conference on Electrical & Computer Engineering, Amirkabir University",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2016,
+    "title": "Performance Analysis of Binary Trie IP-Lookup Tree",
+    "authors": "Shirmarz A.; Sabaei M.; Hoseini M.",
+    "venue": "2nd International Conference on Electrical Engineering & CS",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2015,
+    "title": "Survey of Network Simulator Software",
+    "authors": "Shirmarz A.; Sheikhaei M.",
+    "venue": "International Conference Iran IT",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2015,
+    "title": "Design of a Composed Protocol in VANET",
+    "authors": "Shirmarz A.; Dehghan T.",
+    "venue": "International Conference Iran IT",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2014,
+    "title": "Survey on Network Communication Stack Protocols",
+    "authors": "Shirmarz A.; Emamjomeh E.; Hosseini M.",
+    "venue": "Shahid Beheshti University Conference, Tehran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2014,
+    "title": "Design an End-to-End Channel with TCP-Over-UDP Protocol",
+    "authors": "Azimi M.; Hosseini M.; Shirmarz A.",
+    "venue": "6th ICEEE",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Conference",
+    "year": 2013,
+    "title": "Preventing Black Hole Attacks in MANET",
+    "authors": "Heidari M.; Hoseini M.; Shirmarz A.",
+    "venue": "2nd National Conference on Applied Research in CS, Tehran",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Book",
+    "year": null,
+    "title": "Software Defined Network for Dummies (Farsi translation)",
+    "authors": "Shirmarz A.; Mahmoudi M.",
+    "venue": "Azarfar Publisher · ISBN 978-600-8976-03-5",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Book",
+    "year": null,
+    "title": "SDN Applications in Distributed Datacenters (Farsi translation)",
+    "authors": "Rafighi M.; Shirmarz A.; Motazedi N.",
+    "venue": "Atinegar · ISBN 978-622-6102-14-8",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "category": "Book",
+    "year": null,
+    "title": "Special Topics in Advanced Computer Networks",
+    "authors": "Ghaffari A.; Shirmarz A.",
+    "venue": "Yavarian Publisher · ISBN 978-622-5934-21-4",
+    "doi": "",
+    "url": ""
+  }
+]

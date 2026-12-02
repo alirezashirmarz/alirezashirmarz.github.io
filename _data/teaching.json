@@ -1,0 +1,173 @@
+[
+  {
+    "institution": "ADA University",
+    "location": "Baku, Azerbaijan",
+    "role": "Adjunct Professor",
+    "start": "Sep 2023",
+    "end": "Feb 2024",
+    "courses": [
+      {
+        "name": "Computer Systems Architecture & Organization",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      }
+    ]
+  },
+  {
+    "institution": "Islamic Azad University",
+    "location": "Tehran, Iran",
+    "role": "Adjunct Assistant Professor",
+    "start": "Sep 2022",
+    "end": "Sep 2024",
+    "courses": [
+      {
+        "name": "Operating Systems",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Advanced Operating Systems",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Software Engineering",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Software Evolution",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      }
+    ]
+  },
+  {
+    "institution": "Ale-Taha Institute of Higher Education",
+    "location": "Tehran, Iran",
+    "role": "Adjunct Assistant Professor",
+    "start": "May 2019",
+    "end": "May 2024",
+    "courses": [
+      {
+        "name": "Computer Networks",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Artificial Intelligence",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Data Mining",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Distributed Systems",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Network Management Systems",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Advanced Computer Networks",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      }
+    ]
+  },
+  {
+    "institution": "University of Applied Science & Technology",
+    "location": "Tehran, Iran",
+    "role": "Instructor",
+    "start": "Sep 2012",
+    "end": "Sep 2016",
+    "courses": [
+      {
+        "name": "Internet Engineering",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Operating Systems",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Network Management",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      },
+      {
+        "name": "Computer Networks",
+        "syllabus": "",
+        "slides": "",
+        "video": "",
+        "github": "",
+        "assignments": "",
+        "website": ""
+      }
+    ]
+  }
+]
