@@ -1,0 +1,8 @@
+- **[CGReplay++](https://github.com/dcomp-leris/CGReplaypp)** — Replaying cloud gaming sessions to evaluate UDP, QUIC and SCReAM.
+- **[CGReplay](https://github.com/dcomp-leris/CGReplay)** — Capture and replay of synchronized cloud gaming traffic for QoE and QoS assessment.
+- **[CGSynth](https://github.com/dcomp-leris/CGSynth)** — Synthetic cloud gaming traffic generation and quality-of-experience modeling.
+- **[AR/CG data-plane deployment](https://github.com/dcomp-leris/ARCG-DP-Deployment)** — In-network traffic classification and deployment resources.
+- **[Network telemetry](https://github.com/dcomp-leris/VR-AR-CG-network-telemetry)** — Telemetry for interactive and immersive network applications.
+- **[XR/AR traffic classification](https://github.com/dcomp-leris/XR-AR-NTC)** — Network traffic classification resources for extended reality.
+- **[DCTPQ](https://github.com/dcomp-leris/DCTPQ)** — Dynamic cloud gaming traffic prioritization and multi-queueing.
+- **[POSMAC](https://github.com/dcomp-leris/POSMAC)** — In-network AR/CG traffic classification with online learning.

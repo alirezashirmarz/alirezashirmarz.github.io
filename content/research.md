@@ -1,0 +1,1 @@
+My research focuses on AI-native 5G/6G networks, programmable data planes, distributed and edge-cloud systems, and network-assisted interactive media. I am particularly interested in low-latency 2D/3D streaming, cloud gaming, XR, quality of experience (QoE), adaptive congestion control and AI-agent security.

@@ -1,0 +1,4 @@
+- **2026** — [QoE Comparison from Real to Synthetic](https://doi.org/10.1145/3860633), ACM TOMM.
+- **2026** — CGReplay++ at ACM Multimedia.
+- **2026** — [NICoLE](https://doi.org/10.23919/IFIPNetworking70592.2026.11579010), IFIP Networking.
+- **2025** — [CGSynth](https://doi.org/10.1145/3744969.3748445), ACM SIGCOMM Posters and Demos.
