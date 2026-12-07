@@ -1,0 +1,3 @@
+I am a FAPESP-funded postdoctoral researcher at [UFSCar](https://www.ufscar.br), working with the LERIS Lab and SMARTNESS 2030 in collaboration with Ericsson Research. I received my PhD in Computer Engineering in 2020. My academic and engineering experience spans more than ten years, including university teaching, industrial R&D and research in intelligent networks and distributed systems.
+
+[Google Scholar](https://scholar.google.com/citations?user=zatA3BwAAAAJ) · [ORCID](https://orcid.org/0000-0003-4296-0002) · [LinkedIn](https://www.linkedin.com/in/alirezashirmarz/) · [GitHub](https://github.com/alirezashirmarz) · [Email](mailto:ashirmarz@ufscar.br)

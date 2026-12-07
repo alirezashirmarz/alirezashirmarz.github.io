@@ -1,3 +1,11 @@
-# Website maintenance
+# Maintaining the simple academic website
 
-Edit the JSON files in _data using GitHub's editor. Each course has optional syllabus, slides, video, github, assignments and website URLs. Blank values are hidden. Projects have optional link, video and github fields. Publications have optional DOI and publisher URL. Add only published works. Student status and years should be verified before labeling students as graduates. The original BibTeX file is retained for compatibility, but the public publication page uses publication_list.json. Publication titles and author abbreviations follow the December 2026 CV; verify against publisher metadata when updating. Do not add personal phone numbers or confidential submissions. Merge changes into main to invoke the existing GitHub Pages workflow. CNAME must remain alirezashirmarz.com.
+All public homepage content is in the content/ folder. Edit one Markdown file using GitHub's pencil icon, then commit. No JSON, HTML, Ruby, or CSS knowledge is required.
+
+- Add a record by copying a nearby bullet beginning with a hyphen.
+- Remove a record by deleting its bullet or project heading and paragraph.
+- Add links using [label](https://example.com).
+- Add course resources like: - Computer Networks — [Slides](URL) · [Video](URL) · [GitHub](URL)
+- Add only published papers; never include confidential manuscripts.
+- The previous JSON files are retained for historical reference and legacy pages; the homepage uses content/*.md exclusively.
+- The existing deployment workflow publishes after a commit to main. Keep CNAME unchanged.
