@@ -1,0 +1,3 @@
+- Peer reviewer for Computer Networks, Journal of Cloud Computing, IEEE TNSM, The Journal of Supercomputing and other academic journals.
+- Conference reviewing: NOMS, NetSoft and SBRC.
+- Invited research presentations at P4 Developer Days, UNICAMP, IFPB and SMARTNESS Hour.

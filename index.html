@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Alireza Shirmarz — academic homepage, research and teaching"><title>Alireza Shirmarz | Academic Homepage</title><link rel="stylesheet" href="{{ '/assets/css/simple-academic.css' | relative_url }}"></head><body>
+<nav aria-label="Main navigation"><div class="nav-inner"><a href="#top">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#students">Students</a><a href="#experience">Experience</a><a href="#services">Services</a></div></nav>
+<main id="top"><header><h1>Alireza Shirmarz</h1><p class="subtitle">Postdoctoral Researcher · UFSCar · SMARTNESS 2030</p></header>
+<section id="about"><h2>About</h2><img class="portrait" src="{{ '/assets/img/MyImage.jpeg' | relative_url }}" alt="Alireza Shirmarz" width="180">{% capture content %}{% include_relative content/about.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="research"><h2>Research</h2>{% capture content %}{% include_relative content/research.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="news"><h2>News</h2>{% capture content %}{% include_relative content/news.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="publications"><h2>Publications</h2>{% capture content %}{% include_relative content/publications.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="projects"><h2>Projects</h2>{% capture content %}{% include_relative content/projects.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="software"><h2>Software</h2>{% capture content %}{% include_relative content/software.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="teaching"><h2>Teaching</h2>{% capture content %}{% include_relative content/teaching.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="students"><h2>Students</h2>{% capture content %}{% include_relative content/students.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="experience"><h2>Experience</h2>{% capture content %}{% include_relative content/experience.md %}{% endcapture %}{{ content | markdownify }}</section>
+<section id="services"><h2>Services</h2>{% capture content %}{% include_relative content/services.md %}{% endcapture %}{{ content | markdownify }}</section>
+<footer>Alireza Shirmarz · <a href="#top">Back to top ↑</a></footer></main></body></html>
