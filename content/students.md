@@ -1,15 +1,21 @@
-Supervision and co-advising records. Dates are those recorded in the CV, not necessarily graduation dates.
+Supervision and co-advising records. 
 
 ### MSc students
 
-- **Mateus N. Bragatto** — Implementation of a Prediction and Shared Buffer Management Algorithm in Programmable Switches (expected 2027)
-- **Cheraghi M.** — Improving QoS using intelligent slicing in 5G (2024)
-- **Jahangard L.** — Response time optimization via fuzzy logic in cloud computing (2022)
-- **Khaki M.** — A network software switch based on OpenFlow (2019)
-- **Mohammadi N.** — Deep learning-based encrypted applications’ discrimination in SDN (2022)
-- **Rezazadeh A.** — Ensemble method for network traffic discrimination in SDN (2022)
-- **Thesis advising record** — DDoS attack detection with deep learning (2022)
-- **Rafiee M.** — SOM-based classification for DDoS attack detection in SDN (2019)
+* **Mateus N. Bragatto** — Implementation of a Prediction and Shared Buffer Management Algorithm in Programmable Switches (expected 2027)
+* **Shahab N.** — A novel approach for cryptocurrency decentralized exchange with automatic liquidity and value management using machine learning (2025)
+* **Cheraghi M.** — Improving QoS using intelligent slicing in 5G (2024)
+* **Khanmirza H.** — A novel approach for optimizing response time in blockchain-based distributed learning for vehicular networks (2024)
+* **Akbari F.** — Optimization of resource allocation scheduling in cloud computing using metaheuristic algorithms (2023)
+* **Rezaei Jahangard L.** — Improving efficiency in cloud computing using fuzzy logic-based cloud resource management (2023)
+* **Jahangard L.** — Response time optimization via fuzzy logic in cloud computing (2022)
+* **Mohammadi N.** — Deep learning-based encrypted applications’ discrimination in SDN (2022)
+* **Rezazadeh A.** — Ensemble method for network traffic discrimination in SDN (2022)
+* **Thesis advising record** — DDoS attack detection with deep learning (2022)
+* **Heidari M.** — Presenting a solution to prevent black hole attacks in MANETs (2019)
+* **Khaki M.** — A network software switch based on OpenFlow (2019)
+* **Rafiee M.** — SOM-based classification for DDoS attack detection in SDN (2019)
+
 
 ### BSc students
 
