@@ -21,7 +21,7 @@
 
 - Shirmarz A. et al.. **NICoLE: Are In-Network LLM-Based Agents Cost-Feasible for RTP Video Streaming?.** *IFIP Networking*, 2026. [DOI](https://doi.org/10.23919/IFIPNetworking70592.2026.11579010)
 - Correia L.; Shirmarz A. et al.. **When ECN Lies: Unfairness and Exploitation in L4S Architectures.** *SBRC*, 2026. [DOI](https://doi.org/10.5753/sbrc.2026.19753)
-- Shirmarz A. et al.. **CGReplay++: Replaying Cloud Gaming Sessions to Evaluate UDP, QUIC, and SCReAM.** *ACM Multimedia*, 2026. [Scholar search](https://scholar.google.com/scholar?q=CGReplay%2B%2B%3A%20Replaying%20Cloud%20Gaming%20Sessions%20to%20Evaluate%20UDP%2C%20QUIC%2C%20and%20SCReAM)
+- Shirmarz A. et al.. **CGReplay++: Replaying Cloud Gaming Sessions to Evaluate UDP, QUIC, and SCReAM.** *ACM Multimedia*, 2026. [DOI](https://doi.org/10.1145/3767308.3839015)
 - Shirmarz A. et al.. **CGSynth: Cloud Gaming Synthesizer.** *ACM SIGCOMM Posters and Demos*, 2025. [DOI](https://doi.org/10.1145/3744969.3748445)
 - Shirmarz A. et al.. **In-Network AR/CG Traffic Classification Entirely Deployed in the Programmable Data Plane: Unlocking RTP Features and L4S Integration.** *IEEE NetSoft*, 2025. [DOI](https://doi.org/10.1109/NetSoft64993.2025.11080610)
 - Shirmarz A. et al.. **DCTPQ: Dynamic Cloud Gaming Traffic Prioritization Using Machine Learning and Multi-Queueing for QoE Enhancement.** *SBRC*, 2025. [DOI](https://doi.org/10.5753/sbrc.2025.6266)
