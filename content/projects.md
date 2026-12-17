@@ -4,57 +4,11 @@
 
 Research on AI-native networks, intelligent edge systems and programmable network infrastructures within the SMARTNESS Engineering Research Center.
 
-### C3LA
+##### C3LA WG
+    Cognitive closed-loop architectures for edge services, with research on intelligent network control and automation.
 
-*SMARTNESS · 2023–present*
-
-Cognitive closed-loop architectures for edge services, with research on intelligent network control and automation.
-
-### NEWTON
-
-*SMARTNESS · 2023–present*
-
-In-edge networking for industrial automation, with work on intelligent network infrastructure and real-time services.
-
-### CGReplay & CGReplay++
-
-*LERIS*
-
-Platforms for synchronized cloud gaming traffic capture and replay, enabling reproducible experiments with congestion, transport protocols and quality of experience.
-
-[link](https://github.com/dcomp-leris/CGReplaypp)
-
-### CGSynth
-
-*LERIS*
-
-Synthetic cloud gaming traffic generation using AI-based timing and video synthesis, with evaluation of quality and responsiveness.
-
-[link](https://github.com/dcomp-leris/CGSynth)
-
-### NICoLE
-
-*LERIS · 2026*
-
-In-network LLM-based agents for adaptive RTP video streaming and real-time decision making.
-
-[link](https://doi.org/10.23919/IFIPNetworking70592.2026.11579010)
-
-### Intelligent traffic classification
-
-*LERIS*
-
-Machine learning and programmable data-plane mechanisms for classification of augmented reality and cloud gaming traffic.
-
-[link](https://github.com/dcomp-leris/ARCG-DP-Deployment)
-
-### DCTPQ
-
-*LERIS · 2025*
-
-Dynamic cloud gaming traffic prioritization using machine learning and multiple queues.
-
-[link](https://github.com/dcomp-leris/DCTPQ)
+##### NEWTON WG
+    In-edge networking for industrial automation, with work on intelligent network infrastructure and real-time services.
 
 ### Blockchain-based insurance systems
 
