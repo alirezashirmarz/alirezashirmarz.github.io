@@ -11,7 +11,7 @@ Supervision and co-advising records.
 * **Jahangard L.** — Response time optimization via fuzzy logic in cloud computing (2022)
 * **Mohammadi N.** — Deep learning-based encrypted applications’ discrimination in SDN (2022)
 * **Rezazadeh A.** — Ensemble method for network traffic discrimination in SDN (2022)
-* **Thesis advising record** — DDoS attack detection with deep learning (2022)
+* **Haji Heidari E.** — DDoS attack detection with deep learning (2022)
 * **Heidari M.** — Presenting a solution to prevent black hole attacks in MANETs (2019)
 * **Khaki M.** — A network software switch based on OpenFlow (2019)
 * **Rafiee M.** — SOM-based classification for DDoS attack detection in SDN (2019)
