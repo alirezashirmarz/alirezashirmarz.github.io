@@ -2,34 +2,46 @@
 
 *UFSCar / LERIS / Ericsson Research · 2023–present*
 
-Research on AI-native networks, intelligent edge systems and programmable network infrastructures within the SMARTNESS Engineering Research Center.
+I am a member of two SMARTNESS Engineering Research Center working groups, contributing to research on AI-native networks, intelligent edge systems, and programmable network infrastructures.
 
-##### C3LA WG
-    Cognitive closed-loop architectures for edge services, with research on intelligent network control and automation.
+#### CLA3 Working Group
+CLA3 focuses on cognitive, closed-loop architectures for edge services. Its work includes developing intelligent mechanisms for network control and automation, helping edge systems adapt to changing service and network conditions. It is also active on 2D/3D streaming and QoE.
 
-##### NEWTON WG
-    In-edge networking for industrial automation, with work on intelligent network infrastructure and real-time services.
+#### NEWTON Working Group
+NEWTON focuses on in-edge networking for industrial automation. The group investigates intelligent network infrastructure and real-time services to support the communication and operational needs of industrial applications.
+    
+-------------------------------------------------------------------------------------------------------------------------
 
 ### Blockchain-based insurance systems
 
 *AMITIS Insurance Co. · 2022–2023*
 
-Consulting and research on distributed systems, distributed ledger technology, blockchain development and Solidity smart contracts.
 
-### Programmable network switch development
+I led a startup project developed with support from AMITIS Insurance Co. and the Central Insurance to accelerate
+insurance claims processing. The team designed a distributed application using computer vision to assess accident-related
+damage, Blockchain and Solidity smart contracts to automate claim payment. By connecting damage assessment with payment
+execution, the project aimed to reduce the time from an incident to compensation from days to minutes.
+
+-------------------------------------------------------------------------------------------------------------------------
+
+### Intelligent SDN Controller Development for Autonomous Network Performance Improvement
+
+*Islamic Azad University (IAU) · 2017–2020*
+
+Supported by Islamic Azad University, this project focused on designing, developing, and evaluating open-source SDN controllers to monitor network performance and support its autonomous improvement using the MAPE-K model. The work was developed for the project defined by IAU’s research center and Teleceommunication. 
+
+-------------------------------------------------------------------------------------------------------------------------
+
+### Programmable network switch development 
 
 *Amirkabir University of Technology · 2011–2021*
 
-End-to-end switch development including PCB design, Xilinx FPGA, OpenWrt, OpenFlow 1.3 and a 12 Gbps backplane; the platform matured from TRL 1 to TRL 6.
+This project developed an end-to-end OpenFlow switch platform, from PCB design and Xilinx FPGA implementation to OpenWrt software integration. Supporting OpenFlow 1.3 and a 12 Gbps backplane, the platform progressed from TRL 1 to TRL 6.
+
+-------------------------------------------------------------------------------------------------------------------------
 
 ### Medical laboratory automation
 
 *Parsipol Company & Medical Labs · 2005–2011*
 
-Development of medical laboratory automation software using VB.NET, database administration and network infrastructure.
-
-### Embedded audio processing
-
-*Shahed University · 2003–2009*
-
-Bachelor’s thesis on the design and construction of an AVR-based sound effector for soprano and bass processing.
+Developed software for end-to-end automation of medical laboratory workflows, from patient reception and test registration through instrument processing and delivery of results. The system integrated with automated laboratory analyzers, including Hitachi equipment, and combined application development in VB.NET with database administration and network infrastructure.
